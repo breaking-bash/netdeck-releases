@@ -1,8 +1,10 @@
-# NetDeck
+# NetHelm
 
 See and change your PC's network settings in one place, on Windows 10 and 11.
 
-![NetDeck Dashboard](dashboard.png)
+NetHelm was called NetDeck before 29 December 2026. Your saved settings carry over.
+
+![NetHelm Dashboard](dashboard.png)
 
 *The picture shows made-up devices and figures.*
 
@@ -16,13 +18,13 @@ See and change your PC's network settings in one place, on Windows 10 and 11.
 
 Get the latest version from [Releases](https://github.com/breaking-bash/netdeck-releases/releases/latest):
 
-- **NetDeck-Setup** installs for your user and adds a Start menu entry.
-- **NetDeck-Portable** runs without installing and keeps its data beside the exe.
+- **NetHelm-Setup** installs for your user and adds a Start menu entry.
+- **NetHelm-Portable** runs without installing and keeps its data beside the exe.
 
 The files are not code signed, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**. To check a download, compare it with `SHA256SUMS.txt`:
 
 ```
-Get-FileHash .\NetDeck-Setup-1.0.0.exe -Algorithm SHA256
+Get-FileHash .\NetHelm-Setup-1.0.0.exe -Algorithm SHA256
 ```
 
 Changing settings needs administrator approval. Only scan networks you own or are allowed to check.
