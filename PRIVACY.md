@@ -1,9 +1,9 @@
-# NetDeck Privacy Policy
+# NetHelm Privacy Policy
 
-Last updated: 25 December 2026
+Last updated: 29 December 2026
 Publisher: nsivasamy
 
-NetDeck is a Windows app for viewing and changing this PC's network settings. It has no accounts, no advertising and no usage tracking, and the publisher does not receive your data.
+NetHelm is a Windows app for viewing and changing this PC's network settings. It has no accounts, no advertising and no usage tracking, and the publisher does not receive your data.
 
 ## What stays on your computer
 
